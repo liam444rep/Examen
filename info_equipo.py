@@ -5,6 +5,9 @@ class Persona:
         self.descripcion = descripcion
     def presentar(self):
         print("Nombre: " + self.nombre + " | Pais: " + self.pais + "| descripcion: "+self.descripcion)
+    def saludar(self):
+        print("Saludos a " + self.nombre + " que viene del pais de " + self.pais + " su descripcion es "+self.descripcion)
+
 
 
 nombre = input("NOMBRE: ")
@@ -13,3 +16,4 @@ descripcion = input("DESCRIPCION: ")
 
 info=Persona(nombre, pais, descripcion)
 info.presentar()
+info.saludar()
